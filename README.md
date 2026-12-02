@@ -55,7 +55,7 @@ npx @redocly/cli lint openapi.yaml
 
 ```
 openapi.yaml          специфікація API (єдине джерело правди)
-compose.yaml          сервіси app і db
+compose.yaml          сервіси server і db
 Dockerfile            образ сервера
 db/init.sql           створення таблиці links
 src/server.js         запуск сервера
